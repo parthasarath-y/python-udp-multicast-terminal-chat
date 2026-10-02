@@ -3,7 +3,7 @@ import struct
 import threading
 import sys
 
-# Secret Room details (Don't change these unless you know UDP)
+# Don't change these unless you know UDP
 MCAST_GRP = '224.1.1.1'
 MCAST_PORT = 5007
 print("this chat is continuos to exit type --exit")
